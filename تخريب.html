@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>💀 تخريب الجهاز 💀</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+            -webkit-touch-callout: none;
+        }
+
+        body {
+            font-family: 'Courier New', monospace;
+            background: #000;
+            color: #ff0000;
+            overflow: hidden;
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            touch-action: none;
+        }
+
+        .horror-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: radial-gradient(circle, #ff0000, #8b0000, #000);
+            background-size: 200% 200%;
+            animation: horrorPulse 0.3s ease-in-out infinite;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+
+        @keyframes horrorPulse {
+            0%, 100% { 
+                background-position: 0% 50%; 
+                transform: scale(1);
+            }
+            50% { 
+                background-position: 100% 50%; 
+                transform: scale(1.02);
+            }
+        }
+
+        .destruction-title {
+            font-size: 2.5em;
+            font-weight: bold;
+            text-shadow: 0 0 30px #ff0000, 0 0 60px #ff0000, 0 0 90px #ff0000;
+            animation: violentShake 0.1s ease-in-out infinite;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        @keyframes violentShake {
+            0%, 100% { transform: translateX(0) rotate(0deg); }
+            25% { transform: translateX(-15px) rotate(-5deg); }
+            75% { transform: translateX(15px) rotate(5deg); }
+        }
+
+        .scary-message {
+            font-size: 1.3em;
+            color: #ffff00;
+            text-shadow: 0 0 20px #ffff00, 0 0 40px #ffff00;
+            animation: nightmarePulse 0.5s ease-in-out infinite;
+            text-align: center;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        @keyframes nightmarePulse {
+            0%, 100% { 
+                opacity: 1; 
+                transform: scale(1);
+                color: #ffff00;
+            }
+            50% { 
+                opacity: 0.7; 
+                transform: scale(1.1);
+                color: #ff0000;
+            }
+        }
+
+        .destruction-progress {
+            width: 90%;
+            max-width: 400px;
+            height: 40px;
+            background: #1a0000;
+            border: 3px solid #ff0000;
+            border-radius: 20px;
+            overflow: hidden;
+            margin: 30px auto;
+            box-shadow: 0 0 40px #ff0000, inset 0 0 20px #8b0000;
+            position: relative;
+        }
+
+        .destruction-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #ff0000, #ffff00, #ff0000, #ff00ff, #ff0000);
+            background-size: 300% 100%;
+            animation: destructionFlow 1s linear infinite, horrorPulse 0.3s ease-in-out infinite;
+            width: 0%;
+            position: relative;
+        }
+
+        @keyframes destructionFlow {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 300% 50%; }
+        }
+
+        .evil-status {
+            font-size: 1.5em;
+            color: #00ff00;
+            font-weight: bold;
+            text-shadow: 0 0 25px #00ff00, 0 0 50px #00ff00;
+            animation: glitchEffect 0.2s ease-in-out infinite;
+            margin: 20px;
+            text-align: center;
+        }
+
+        @keyframes glitchEffect {
+            0%, 100% { 
+                text-shadow: 0 0 25px #00ff00; 
+                transform: translateX(0);
+            }
+            25% { 
+                text-shadow: -5px 0 #ff0000, 5px 0 #00ff00; 
+                transform: translateX(-2px);
+            }
+            50% { 
+                text-shadow: 5px 0 #ff0000, -5px 0 #00ff00; 
+                transform: translateX(2px);
+            }
+            75% { 
+                text-shadow: 0 0 30px #ffff00; 
+                transform: translateX(0);
+            }
+        }
+
+        .death-countdown {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            font-size: 2em;
+            color: #ff0000;
+            font-weight: bold;
+            text-shadow: 0 0 20px #ff0000;
+            animation: countdownPulse 1s ease-in-out infinite;
+            z-index: 10000;
+        }
+
+        @keyframes countdownPulse {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.3); opacity: 0.7; }
+        }
+
+        .floating-terror {
+            position: fixed;
+            font-size: 3em;
+            z-index: 9998;
+            animation: floatTerror 3s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes floatTerror {
+            0%, 100% { 
+                transform: translateY(0) rotate(0deg); 
+                opacity: 0.8;
+            }
+            50% { 
+                transform: translateY(-50px) rotate(180deg); 
+                opacity: 1;
+            }
+        }
+
+        .blood-drip {
+            position: fixed;
+            width: 5px;
+            height: 30px;
+            background: linear-gradient(to bottom, #ff0000, #8b0000);
+            border-radius: 0 0 50% 50%;
+            animation: dripFall linear infinite;
+            z-index: 1;
+        }
+
+        @keyframes dripFall {
+            to { 
+                transform: translateY(100vh);
+                opacity: 0;
+            }
+        }
+
+        .creepy-cursor {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            background: radial-gradient(circle, #ff0000, #8b0000);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 10001;
+            animation: evilCursorPulse 0.5s ease-in-out infinite;
+            box-shadow: 0 0 30px #ff0000;
+        }
+
+        @keyframes evilCursorPulse {
+            0%, 100% { 
+                transform: scale(1); 
+                box-shadow: 0 0 30px #ff0000;
+            }
+            50% { 
+                transform: scale(1.3); 
+                box-shadow: 0 0 50px #ff0000, 0 0 80px #8b0000;
+            }
+        }
+
+        .satanic-message {
+            position: fixed;
+            bottom: 50px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 1.2em;
+            color: #ff00ff;
+            text-shadow: 0 0 20px #ff00ff;
+            animation: satanicPulse 2s ease-in-out infinite;
+            text-align: center;
+            z-index: 9999;
+        }
+
+        @keyframes satanicPulse {
+            0%, 100% { 
+                opacity: 0.5; 
+                transform: translateX(-50%) scale(0.9);
+            }
+            50% { 
+                opacity: 1; 
+                transform: translateX(-50%) scale(1.1);
+            }
+        }
+
+        .mobile-warning {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: #ff0000;
+            color: #ffffff;
+            padding: 10px;
+            text-align: center;
+            font-size: 1.2em;
+            font-weight: bold;
+            z-index: 10002;
+            animation: warningFlash 0.5s ease-in-out infinite;
+        }
+
+        @keyframes warningFlash {
+            0%, 100% { background: #ff0000; }
+            50% { background: #8b0000; }
+        }
+
+        .vibration-effect {
+            animation: violentVibration 0.1s ease-in-out infinite;
+        }
+
+        @keyframes violentVibration {
+            0%, 100% { transform: translate(0, 0); }
+            25% { transform: translate(-2px, 2px); }
+            50% { transform: translate(2px, -2px); }
+            75% { transform: translate(-2px, -2px); }
+        }
+
+        .demonic-face {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 150px;
+            z-index: 9997;
+            animation: demonicAppear 4s ease-in-out infinite;
+            display: none;
+        }
+
+        @keyframes demonicAppear {
+            0%, 100% { 
+                opacity: 0; 
+                transform: translate(-50%, -50%) scale(0.3) rotate(0deg);
+            }
+            50% { 
+                opacity: 1; 
+                transform: translate(-50%, -50%) scale(2) rotate(360deg);
+            }
+        }
+
+        .final-scream {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 4em;
+            color: #ffffff;
+            font-weight: bold;
+            text-shadow: 0 0 50px #ff0000, 0 0 100px #ff0000;
+            z-index: 10003;
+            display: none;
+            animation: finalScreamEffect 0.5s ease-in-out infinite;
+        }
+
+        @keyframes finalScreamEffect {
+            0%, 100% { 
+                transform: translate(-50%, -50%) scale(1); 
+                opacity: 1;
+            }
+            50% { 
+                transform: translate(-50%, -50%) scale(1.5); 
+                opacity: 0.5;
+            }
+        }
+
+        /* تأثيرات خاصة بالجوال */
+        @media (max-width: 768px) {
+            .destruction-title {
+                font-size: 2em;
+            }
+            
+            .scary-message {
+                font-size: 1.1em;
+                margin: 10px;
+            }
+            
+            .evil-status {
+                font-size: 1.2em;
+            }
+            
+            .death-countdown {
+                font-size: 1.5em;
+                top: 60px;
+            }
+            
+            .floating-terror {
+                font-size: 2em;
+            }
+        }
+
+        /* منع التكبير والتصغير */
+        @media (orientation: landscape) {
+            .horror-screen {
+                transform: rotate(-90deg);
+                transform-origin: center center;
+                width: 100vh;
+                height: 100vw;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- تحذير علوي -->
+    <div class="mobile-warning" id="mobileWarning">
+        🚨 تحذير: جهازك يدمر الآن! 🚨
+    </div>
+
+    <!-- عد تنازلي للموت -->
+    <div class="death-countdown" id="deathCountdown">
+        ⏰ 10
+    </div>
+
+    <!-- الشاشة الرئيسية للتخريب -->
+    <div class="horror-screen" id="horrorScreen">
+        <div class="destruction-title">💀 تخريب الجهاز 💀</div>
+        <div class="scary-message">🔥 هاتفك مصاب بفيروس شيطاني 🔥</div>
+        
+        <div class="destruction-progress">
+            <div class="destruction-fill" id="destructionFill"></div>
+        </div>
+        
+        <div class="evil-status" id="evilStatus">💣 جاري تفجير النظام 💣</div>
+        
+        <div class="scary-message" id="statusMessage">👹 الشيطان يتحكم في جهازك الآن 👹</div>
+        
+        <div class="scary-message">⚠️ لا تحاول إغلاق الصفحة ⚠️</div>
+        <div class="scary-message">🔓 بياناتك تُسرق الآن 🔓</div>
+        <div class="scary-message">💀 هاتفك سيتوقف عن العمل قريباً 💀</div>
+    </div>
+
+    <!-- وجوه شيطانية عائمة -->
+    <div class="floating-terror" style="top: 10%; left: 10%;">👹</div>
+    <div class="floating-terror" style="top: 20%; right: 15%; animation-delay: 1s;">👺</div>
+    <div class="floating-terror" style="bottom: 30%; left: 20%; animation-delay: 2s;">💀</div>
+    <div class="floating-terror" style="bottom: 20%; right: 10%; animation-delay: 3s;">🔥</div>
+    <div class="floating-terror" style="top: 50%; left: 5%; animation-delay: 1.5s;">⚡</div>
+
+    <!-- رسائل شيطانية -->
+    <div class="satanic-message" id="satanicMessage">
+        🌑 القوى المظلمة تسيطر عليك 🌑
+    </div>
+
+    <!-- مؤشر شرير -->
+    <div class="creepy-cursor" id="creepyCursor"></div>
+
+    <!-- وجه شيطاني -->
+    <div class="demonic-face" id="demonicFace">👿</div>
+
+    <!-- الصرخة النهائية -->
+    <div class="final-scream" id="finalScream">💀</div>
+
+    <script>
+        let destructionProgress = 0;
+        let countdown = 10;
+        let terrorLevel = 1;
+        
+        // قائمة الرسائل المرعبة
+        const scaryMessages = [
+            '🔥 جاري حذف جميع الصور 🔥',
+            '💣 تفجير البطارية الآن 💣',
+            '👹 الشيطان يقرأ رسائلك 👹',
+            '🔓 سرقة كلمات المرور 🔓',
+            '💀 تدمير الشاشة permanently 💀',
+            '⚡ صعق الكهرباء وهمي ⚡',
+            '🌑 استدعاء الأرواح الشريرة 🌑',
+            '🔪 اختراق الكاميرا 🔪',
+            '💊 حقن الفيروس في النظام 💊',
+            '🎭 هذه ليست نكتة - حقيقة 🎭',
+            '📱 هاتفك سيصبح طوبة 📱',
+            '🌋 انفجار الهاتف قريباً 🌋',
+            '👁️ يراقبك من الشاشة 👁️',
+            '🔗 الاتصال بالعالم السفلي 🔗',
+            '💫 سيطرة شيطانية كاملة 💫'
+        ];
+        
+        const evilStatuses = [
+            '💣 جاري تفجير النظام 💣',
+            '🔥 حرق المعالج 🔥',
+            '💀 تدمير الذاكرة 💀',
+            '👹 السيطرة الشيطانية 👹',
+            '⚡ صعق الجهاز ⚡',
+            '🌑 استدعاء الشياطين 🌑',
+            '🔪 تدمير الملفات 🔪',
+            '💊 حقن الفيروسات 💊'
+        ];
+
+        // إنشاء قطرات الدم
+        function createBloodDrip() {
+            const drip = document.createElement('div');
+            drip.className = 'blood-drip';
+            drip.style.left = Math.random() * 100 + '%';
+            drip.style.animationDuration = (Math.random() * 3 + 2) + 's';
+            drip.style.animationDelay = Math.random() * 2 + 's';
+            document.body.appendChild(drip);
+            
+            setTimeout(() => {
+                if (drip.parentNode) {
+                    drip.parentNode.removeChild(drip);
+                }
+            }, 5000);
+        }
+
+        // تحديث شريط التدمير
+        function updateDestruction() {
+            destructionProgress += Math.random() * 20 + 10;
+            if (destructionProgress > 100) destructionProgress = 100;
+            
+            document.getElementById('destructionFill').style.width = destructionProgress + '%';
+            
+            // تحديث الرسالة المرعبة
+            const randomMessage = scaryMessages[Math.floor(Math.random() * scaryMessages.length)];
+            document.getElementById('statusMessage').textContent = randomMessage;
+            
+            // تحديث الحالة الشريرة
+            const randomStatus = evilStatuses[Math.floor(Math.random() * evilStatuses.length)];
+            document.getElementById('evilStatus').textContent = randomStatus;
+            
+            // زيادة مستوى الرعب
+            if (destructionProgress > 50) {
+                document.body.classList.add('vibration-effect');
+            }
+            
+            if (destructionProgress < 100) {
+                setTimeout(updateDestruction, Math.random() * 1000 + 300);
+            } else {
+                showFinalDestruction();
+            }
+        }
+
+        // تحديث العد التنازلي
+        function updateCountdown() {
+            countdown--;
+            document.getElementById('deathCountdown').textContent = '⏰ ' + countdown;
+            
+            if (countdown <= 3) {
+                document.getElementById('deathCountdown').style.color = '#ffff00';
+                document.getElementById('deathCountdown').style.fontSize = '3em';
+            }
+            
+            if (countdown <= 0) {
+                triggerFinalScream();
+            } else {
+                setTimeout(updateCountdown, 1000);
+            }
+        }
+
+        // التدمير النهائي
+        function showFinalDestruction() {
+            document.getElementById('horrorScreen').style.display = 'none';
+            document.getElementById('mobileWarning').style.display = 'none';
+            document.getElementById('demonicFace').style.display = 'block';
+            
+            // اهتزاز عنيف
+            if (navigator.vibrate) {
+                navigator.vibrate([200, 100, 200, 100, 200, 100, 500]);
+            }
+            
+            setTimeout(() => {
+                location.reload();
+            }, 4000);
+        }
+
+        // الصرخة النهائية
+        function triggerFinalScream() {
+            document.getElementById('finalScream').style.display = 'block';
+            
+            // اهتزاز عنيف جداً
+            if (navigator.vibrate) {
+                navigator.vibrate([100, 50, 100, 50, 100, 50, 200, 50, 200, 50, 500]);
+            }
+            
+            // محاولة فتح وضع ملء الشاشة
+            if (document.documentElement.requestFullscreen) {
+                document.documentElement.requestFullscreen();
+            }
+            
+            setTimeout(() => {
+                location.reload();
+            }, 3000);
+        }
+
+        // تحريك المؤشر الشرير
+        function moveEvilCursor() {
+            const cursor = document.getElementById('creepyCursor');
+            cursor.style.left = Math.random() * (window.innerWidth - 60) + 'px';
+            cursor.style.top = Math.random() * (window.innerHeight - 60) + 'px';
+        }
+
+        // تغيير الرسالة الشيطانية
+        function updateSatanicMessage() {
+            const messages = [
+                '🌑 القوى المظلمة تسيطر عليك 🌑',
+                '👹 الشيطان يملك هاتفك 👹',
+                '💀 الموت قادم لا محالة 💀',
+                '🔥 جهنم تنتظرك 🔥',
+                '⚡ لا مفر من المصير ⚡'
+            ];
+            
+            document.getElementById('satanicMessage').textContent = messages[Math.floor(Math.random() * messages.length)];
+        }
+
+        // محاولة منع الخروج
+        function preventExit(e) {
+            e.preventDefault();
+            e.returnValue = '🚨 تحذير: الخروج سيؤدي لتدمير هاتفك نهائياً! 🚨';
+            return '🚨 تحذير: الخروج سيؤدي لتدمير هاتفك نهائياً! 🚨';
+        }
+
+        // تهتز الشاشة
+        function vibrateScreen() {
+            if (navigator.vibrate) {
+                navigator.vibrate(100);
+            }
+            document.body.classList.add('vibration-effect');
+            setTimeout(() => {
+                document.body.classList.remove('vibration-effect');
+            }, 200);
+        }
+
+        // تهيئة الرعب المحمول
+        function initMobileHorror() {
+            updateDestruction();
+            updateCountdown();
+            
+            // المؤشر الشرير
+            setInterval(moveEvilCursor, 150);
+            
+            // قطرات الدم
+            setInterval(createBloodDrip, 800);
+            
+            // رسائل شيطانية
+            setInterval(updateSatanicMessage, 2000);
+            
+            // اهتزاز منتظم
+            setInterval(vibrateScreen, 2000);
+            
+            // منع الخروج
+            window.addEventListener('beforeunload', preventExit);
+            window.addEventListener('pagehide', preventExit);
+            
+            // تغيير العنوان باستمرار
+            setInterval(() => {
+                const titles = ['💀 تخريب 💀', '🔥 هاتفك مدمر 🔥', '👹 الشيطان يسيطر 👹', '💣 انفجار قريب 💣'];
+                document.title = titles[Math.floor(Math.random() * titles.length)];
+            }, 500);
+            
+            // محاولة منع التحكم
+            document.addEventListener('touchstart', e => e.preventDefault());
+            document.addEventListener('touchmove', e => e.preventDefault());
+            document.addEventListener('touchend', e => e.preventDefault());
+            document.addEventListener('contextmenu', e => e.preventDefault());
+            
+            // محاولة منع الاختصارات
+            document.addEventListener('keydown', e => {
+                if (e.key === 'Escape' || e.key === 'Back' || 
+                    (e.key === 'F11') || (e.ctrlKey && e.key === 'w') ||
+                    (e.altKey && e.key === 'F4')) {
+                    e.preventDefault();
+                    return false;
+                }
+            });
+            
+            // محاولة فحص اللمس
+            document.addEventListener('touchstart', () => {
+                if (navigator.vibrate) {
+                    navigator.vibrate(50);
+                }
+            });
+            
+            // محاولة منع التكبير
+            document.addEventListener('gesturestart', e => e.preventDefault());
+            document.addEventListener('gesturechange', e => e.preventDefault());
+            document.addEventListener('gestureend', e => e.preventDefault());
+            
+            // محاولة فتح وضع ملء الشاشة
+            setTimeout(() => {
+                if (document.documentElement.requestFullscreen) {
+                    document.documentElement.requestFullscreen().catch(() => {});
+                }
+                if (screen.orientation && screen.orientation.lock) {
+                    screen.orientation.lock('landscape').catch(() => {});
+                }
+            }, 2000);
+        }
+
+        // بدء الرعب فور التحميل
+        window.addEventListener('load', initMobileHorror);
+        
+        // محاولة منع التركيز
+        window.addEventListener('blur', () => {
+            window.focus();
+        });
+        
+        // محاولة منع التبديل بين التطبيقات
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) {
+                document.title = '🚨 عد إليك! 🚨';
+                setTimeout(() => {
+                    window.focus();
+                }, 100);
+            }
+        });
+    </script>
+</body>
+</html>
